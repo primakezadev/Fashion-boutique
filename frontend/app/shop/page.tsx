@@ -1,6 +1,6 @@
 import { fetchProducts } from '@/services/shop';
 import ProductCard from '@/components/ProductCard';
-import Navbar from '@/components/Navbar';
+
 import Image from 'next/image';
 import { Product } from '@/types/product';
 
@@ -21,7 +21,7 @@ export default async function ShopPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Navbar />
+   
       
       {/* Shop Hero */}
       <section className="relative bg-gradient-to-r from-black to-gray-900 text-white px-6 py-20 md:py-32 overflow-hidden">
